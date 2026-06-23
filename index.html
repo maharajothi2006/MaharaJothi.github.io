@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahara Jothi K — B.E CSE Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- STARFIELD -->
+<canvas id="star-canvas"></canvas>
+
+<!-- NAV -->
+<nav>
+  <a href="#home" class="nav-logo">MJ<span>K</span></a>
+  <ul class="nav-links" role="list">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation">
+  <a href="#home"     class="mob-link">Home</a>
+  <a href="#about"    class="mob-link">About</a>
+  <a href="#projects" class="mob-link">Projects</a>
+  <a href="#contact"  class="mob-link">Contact</a>
+</div>
+
+<!-- ══════════════════════════════════════
+     HOME
+══════════════════════════════════════ -->
+<section id="home">
+  <div class="home-grid">
+    <!-- Left -->
+    <div>
+      <div class="home-badge">Open to Internships &amp; Opportunities</div>
+
+      <h1 class="home-name">
+        <span class="first">Mahara Jothi</span>
+        <span class="last">K.</span>
+      </h1>
+
+      <p class="home-subtitle">
+        <strong>B.E Computer Science &amp; Engineering</strong> student at
+        University College of Engineering Nagercoil (2023–2027) — passionate
+        about <strong>Frontend Development</strong>, building user-friendly
+        interfaces, and growing through real-world experience.
+      </p>
+
+      <a href="Resume__2_.pdf" download class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Download My Resume
+      </a>
+
+      <div class="stat-chips">
+        <div class="stat-chip"><span>2023–2027</span> B.E CSE</div>
+        <div class="stat-chip"><span>1</span> Project</div>
+        <div class="stat-chip"><span>HTML5</span> &amp; CSS3</div>
+        <div class="stat-chip"><span>Java</span> &amp; Python</div>
+      </div>
+    </div>
+
+    <!-- Right visual -->
+    <div class="home-visual" aria-hidden="true">
+      <div class="orbit-ring">
+        <div class="orbit-dot"></div>
+        <div class="orbit-center">
+          <div class="orbit-icon">💻</div>
+          <p>CSE Student</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     ABOUT
+══════════════════════════════════════ -->
+<section id="about">
+  <div class="section-inner">
+    <div class="reveal">
+      <p class="section-label">01 — About</p>
+      <h2 class="section-title">About <em>Me</em></h2>
+      <div class="rule"></div>
+    </div>
+
+    <div class="about-grid">
+      <!-- Profile card -->
+      <div class="profile-card reveal">
+        <div class="profile-img-placeholder">
+  <img src="photo.jpg" alt="Mahara Jothi K" />
+</div>
+        <div class="profile-card-body">
+          <h3>Mahara Jothi K</h3>
+          <p>B.E CSE Student · 2023–2027</p>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">Web Tech</span>
+            <span class="skill-tag">Data Structures</span>
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Teamwork</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bio -->
+      <div class="about-text reveal">
+        <p>
+          I'm <strong>Mahara Jothi K</strong>, a motivated
+          <span class="highlight">B.E Computer Science &amp; Engineering</span>
+          student at University College of Engineering Nagercoil (Batch 2023–2027),
+          passionate about creating technology that is intuitive, accessible, and
+          genuinely useful to people.
+        </p>
+        <p>
+          I have hands-on experience designing a <strong>Chat Application UI</strong>
+          through the <span class="highlight">Naan Mudhalvan project</span> — a
+          government-backed initiative that gave me practical exposure to
+          real-world interface design, user experience thinking, and collaborative
+          development workflows.
+        </p>
+        <p>
+          My technical foundation covers <strong>Java &amp; Python</strong>
+          (high-level programming), <strong>C</strong> (core logic and memory),
+          <strong>HTML5 &amp; CSS3</strong> (frontend), and fundamental
+          <strong>Data Structures</strong>. I complement these with soft skills
+          like strategic planning, team building, and clear communication.
+        </p>
+
+        <div class="about-stats">
+          <div class="about-stat">
+            <div class="num">4th</div>
+            <div class="lbl">Year (2027)</div>
+          </div>
+          <div class="about-stat">
+            <div class="num">5+</div>
+            <div class="lbl">Skills</div>
+          </div>
+          <div class="about-stat">
+            <div class="num">1</div>
+            <div class="lbl">Live Project</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     PROJECTS
+══════════════════════════════════════ -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="reveal">
+      <p class="section-label">02 — Work</p>
+      <h2 class="section-title">My <em>Project</em></h2>
+      <div class="rule"></div>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Card 1 -->
+      <article class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon">🛂</div>
+          <span class="project-tag completed-tag">✓ Completed</span>
+        </div>
+        <h3>Passport Automation System</h3>
+        <p>
+          Built a digitalised passport application and verification system that
+          replaces manual paperwork with a structured online workflow. Features
+          include applicant registration, document submission, status tracking,
+          and an officer review dashboard — streamlining the end-to-end process.
+        </p>
+        <div class="project-stack">
+          <span class="stack-pill">HTML5</span>
+          <span class="stack-pill">CSS3</span>
+          <span class="stack-pill">Java</span>
+          <span class="stack-pill">Python</span>
+          <span class="stack-pill">Database</span>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon">💬</div>
+          <span class="project-tag completed-tag">✓ Completed</span>
+        </div>
+        <h3>Chat Application UI</h3>
+        <p>
+          Designed and developed a fully functional Chat Application User
+          Interface as part of the Tamil Nadu Government's
+          <strong style="color:var(--text)">Naan Mudhalvan</strong> skilling
+          programme. Focused on clean layout, real-time message flow design,
+          intuitive navigation, and a responsive interface across all screen sizes.
+        </p>
+        <div class="project-stack">
+          <span class="stack-pill">HTML5</span>
+          <span class="stack-pill">CSS3</span>
+          <span class="stack-pill">JavaScript</span>
+          <span class="stack-pill">UI Design</span>
+          <span class="stack-pill">Naan Mudhalvan</span>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon">🌐</div>
+          <span class="project-tag">Personal</span>
+        </div>
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          This very portfolio — a single-page application with a cinematic
+          dark-mode design, animated starfield background, smooth scroll
+          navigation, and a fully responsive layout. Built entirely with
+          HTML5, CSS3, and Vanilla JavaScript without any frameworks.
+        </p>
+        <div class="project-stack">
+          <span class="stack-pill">HTML5</span>
+          <span class="stack-pill">CSS3</span>
+          <span class="stack-pill">Vanilla JS</span>
+          <span class="stack-pill">Responsive</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CONTACT
+══════════════════════════════════════ -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="reveal">
+      <p class="section-label">03 — Reach Out</p>
+      <h2 class="section-title">Get <em>In Touch</em></h2>
+      <div class="rule"></div>
+    </div>
+
+    <div class="contact-layout">
+      <div class="contact-intro reveal">
+        <p>
+          Reach out through any channel below and I'll get back to you as
+          soon as possible.
+        </p>
+      </div>
+
+      <div class="contact-channels reveal">
+
+        <!-- Email -->
+        <a href="mailto:maharajothi2006@gmail.com" class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div class="contact-item-text">
+            <div class="lbl">Email</div>
+            <div class="val">maharajothi2006@gmail.com</div>
+          </div>
+          <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/mahara-jothi-b6a2482a1" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </div>
+          <div class="contact-item-text">
+            <div class="lbl">LinkedIn</div>
+            <div class="val">linkedin.com/in/mahara-jothi-b6a2482a1</div>
+          </div>
+          <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+
+        <!-- Phone -->
+        <a href="tel:+916369668089" class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <div class="contact-item-text">
+            <div class="lbl">Phone</div>
+            <div class="val">+91 6369 668 089</div>
+          </div>
+          <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  Designed &amp; built by <span>Mahara Jothi K</span> &mdash; &copy; <span id="yr"></span>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* ── STARFIELD ──────────────────────────────── */
+  (function () {
+    const canvas = document.getElementById('star-canvas');
+    const ctx    = canvas.getContext('2d');
+    let stars    = [];
+    function resize() {
+      canvas.width  = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    function seed() {
+      stars = [];
+      const n = Math.floor((canvas.width * canvas.height) / 5500);
+      for (let i = 0; i < n; i++) {
+        stars.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.2 + 0.2,
+          a: Math.random(),
+          s: (Math.random() - 0.5) * 0.15,
+        });
+      }
+    }
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      stars.forEach(s => {
+        s.a += s.s * 0.015;
+        if (s.a <= 0 || s.a >= 1) s.s *= -1;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(180,220,255,${s.a})`;
+        ctx.fill();
+      });
+      requestAnimationFrame(draw);
+    }
+    resize(); seed(); draw();
+    window.addEventListener('resize', () => { resize(); seed(); });
+  })();
+
+  /* ── NAV ACTIVE + HAMBURGER ─────────────────── */
+  const navLinks   = document.querySelectorAll('.nav-links a');
+  const mobLinks   = document.querySelectorAll('.mob-link');
+  const hamburger  = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const sections   = document.querySelectorAll('section[id]');
+
+  hamburger.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open);
+  });
+  mobLinks.forEach(a => {
+    a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const id = e.target.id;
+        navLinks.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { threshold: 0.35 });
+  sections.forEach(s => io.observe(s));
+
+  /* ── SCROLL REVEAL ───────────────────────────── */
+  const ro = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        ro.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = (i % 4) * 80 + 'ms';
+    ro.observe(el);
+  });
+</script>
+</body>
+</html>
